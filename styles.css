@@ -137,6 +137,9 @@ figcaption { font-size: var(--text-sm); font-weight: 500; color: var(--color-mut
 .week dt { font: var(--display-weight) var(--text-lg)/1.2 var(--font-display); letter-spacing: var(--tracking-display); }
 .week dd { margin: 0; color: var(--color-ink-2); }
 
+/* a second part inside one case */
+.case__second { margin-top: var(--space-3xl); }
+
 /* footer */
 .footer { padding-block: var(--section-gap-s) var(--space-2xl); background: var(--color-paper-2); }
 .footer__inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); }

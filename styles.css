@@ -32,6 +32,7 @@ html { scroll-padding-top: var(--nav-h); }
 .btn--secondary { padding-inline: 0; background: none; color: currentColor; text-decoration: underline var(--rule-hair); text-underline-offset: 0.32em; }
 .btn--secondary:hover { color: var(--color-mark); }
 .btn--secondary:active { color: var(--color-ink-2); }
+.links { display: flex; flex-wrap: wrap; column-gap: var(--space-lg); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xl); }
 
 /* hero: twelve columns plus two outer tracks, so the field can start on a column line and run to the bleed */
